@@ -1,16 +1,10 @@
-<p align="center">
-  <img src="./banner.png" alt="Jeff Hantouli — Founder at Traqt" width="100%" />
-</p>
+Hey, I'm Jeff.
 
-Building **[Traqt](https://traqt.net)** — mobile app growth & App Store Optimization software — alongside open-source tools for AI coding agents.
+I build [Traqt](https://traqt.net) for mobile app founders, plus open-source tools for AI coding agents.
 
-### Featured Open Source
+**What I'm working on**
 
-| Project | What it does | Install |
-|---|---|---|
-| **[TraqtMCP](https://github.com/traqt/TraqtMCP)** | Open-source App Store & Google Play ASO toolkit for Claude, Cursor, Codex & Gemini CLI | `npx -y @traqt/mcp` |
-| **[submit-everywhere](https://github.com/Jeffhantouli/submit-everywhere)** | Give your AI agent your URL — finds matching directories, submits via Browser + AgentMail, and verifies live HTML backlinks | `npx -y github:Jeffhantouli/submit-everywhere init` |
+- [TraqtMCP](https://github.com/traqt/TraqtMCP): App Store and Google Play ASO server for Claude, Cursor, Codex, and Gemini CLI.
+- [submit-everywhere](https://github.com/Jeffhantouli/submit-everywhere): Give your AI agent a URL to find matching directories, submit via AgentMail, and check which backlinks actually went live.
 
-### Links
-
-[traqt.net](https://traqt.net) · [github.com/traqt](https://github.com/traqt) · [X (@jeffhantoulii)](https://x.com/jeffhantoulii)
+[traqt.net](https://traqt.net) / [x.com/jeffhantoulii](https://x.com/jeffhantoulii)
